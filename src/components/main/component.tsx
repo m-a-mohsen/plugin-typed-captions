@@ -40,7 +40,7 @@ function TypedCaptions({ intl, pluginApi, uuid }: TypedCaptionsProps): React.Rea
           name: intl.formatMessage(intlMessages.menuTitle, {
             0: menu.payloadJson.captionLocale,
           }),
-          buttonIcon: 'closed_caption' as any,
+          buttonIcon: { iconName: 'closed_caption' } as any,
           section: sectionName,
           open: true,
           contentFunction: (element: HTMLElement) => {
@@ -91,7 +91,7 @@ function TypedCaptions({ intl, pluginApi, uuid }: TypedCaptionsProps): React.Rea
       pluginApi.setMediaAreaItems([
         new MediaAreaSeparator({}),
         new MediaAreaOption({
-          icon: 'closed_caption' as any,
+          icon: { iconName: 'closed_caption' } as any,
           label: actionButtonDropdownLabel,
           tooltip: 'this is a button injected by plugin',
           allowed: true,
